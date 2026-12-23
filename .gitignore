@@ -1,0 +1,61 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Python virtual environments and local settings
+.env
+.env/
+.venv/
+env/
+venv/
+ENV/
+ENV*/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test output (pytest, unittest, coverage, etc.)
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+test-results/
+junit-*.xml
+
+# IPython/Jupyter
+.ipynb_checkpoints/
+
+# Type checkers and linters
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pyrightcache/
+.ruff_cache/
+
+# Editors
+.vscode/*
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
